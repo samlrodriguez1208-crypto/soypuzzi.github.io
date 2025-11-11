@@ -1,0 +1,238 @@
+/* ==== ESTILOS GENERALES ==== */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom right, #e0f7fa, #b3e5fc);
+    color: #033b49;
+}
+
+/* ==== ENCABEZADO ==== */
+header {
+    background: linear-gradient(90deg, #0288d1, #4dd0e1);
+    color: white;
+    padding: 1.2rem;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+/* ==== NAVEGACIÓN ==== */
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    padding: 6px 10px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    color: #e0f7fa;
+}
+
+/* ==== CONTENIDO PRINCIPAL ==== */
+main {
+    padding: 2rem;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* ==== TITULOS ==== */
+h1, h2 {
+    color: #01579b;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 1rem;
+}
+
+/* ==== SECCIONES ==== */
+section {
+    background-color: #ffffffd9;
+    margin-bottom: 25px;
+    padding: 1.8rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* ==== CONTENIDO PRINCIPAL EN DOS COLUMNAS ==== */
+.contenido-principal {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.contenido-principal section {
+    flex: 1 1 45%;
+}
+
+/* ==== PÁRRAFOS ==== */
+p {
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+/* ==== GALERÍA ==== */
+.galeria .imagenes-galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.galeria img {
+    max-width: 220px;
+    border-radius: 10px;
+    border: 3px solid #b3e5fc;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.galeria img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ==== TESTIMONIOS Y CURIOSIDADES ==== */
+.testimonios {
+    background-color: #e0f7fa;
+    border-left: 6px solid #00acc1;
+}
+
+.testimonios ul {
+    list-style-type: disc;
+    padding-left: 1.5rem;
+}
+
+/* ==== TABLAS ==== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 0.95rem;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table, th, td {
+    border: 1px solid #b3e5fc;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #0288d1;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f1faff;
+}
+
+tbody tr:hover {
+    background-color: #e0f7fa;
+}
+
+/* ==== PIE DE PÁGINA ==== */
+footer {
+    background: linear-gradient(90deg, #01579b, #4dd0e1);
+    color: white;
+    text-align: center;
+    padding: 1.2rem;
+    font-size: 0.9rem;
+    letter-spacing: 0.3px;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* ==== DISEÑO RESPONSIVO ==== */
+@media (max-width: 768px) {
+    .contenido-principal {
+        flex-direction: column;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    main {
+        padding: 1.2rem;
+    }
+
+    section {
+        padding: 1.2rem;
+    }
+
+    .galeria img {
+        max-width: 90%;
+    }
+}
+ /* Estilos básicos para la funcionalidad, puedes moverlos a index.css */
+        .tab-content {
+            display: none;
+            padding: 20px 0;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        .tab-container {
+            margin: 20px 0;
+            text-align: center;
+        }
+        .tab-button {
+            padding: 10px 20px;
+            margin: 0 5px;
+            cursor: pointer;
+            border: 1px solid #ccc;
+            background-color: #f0f0f0;
+            border-radius: 5px;
+        }
+        .tab-button.active {
+            background-color: #007bff;
+            color: white;
+            border-color: #007bff;
+        }
+        .galeria-imagenes {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .galeria-imagenes img {
+            width: 30%; /* Para mostrar 3 imágenes por fila */
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        
